@@ -1,0 +1,212 @@
+[
+ {
+  "endpoint": "dashboard (/api/me)",
+  "concurrency": 1,
+  "requests": 200,
+  "errors": 0,
+  "rps": 680.9,
+  "p50_ms": 1.4,
+  "p95_ms": 2.6,
+  "max_ms": 3.0
+ },
+ {
+  "endpoint": "dashboard (/api/me)",
+  "concurrency": 10,
+  "requests": 200,
+  "errors": 0,
+  "rps": 569.4,
+  "p50_ms": 16.3,
+  "p95_ms": 28.1,
+  "max_ms": 44.4
+ },
+ {
+  "endpoint": "dashboard (/api/me)",
+  "concurrency": 25,
+  "requests": 200,
+  "errors": 0,
+  "rps": 343.6,
+  "p50_ms": 63.4,
+  "p95_ms": 129.3,
+  "max_ms": 191.0
+ },
+ {
+  "endpoint": "opportunities (144 tenders)",
+  "concurrency": 1,
+  "requests": 200,
+  "errors": 0,
+  "rps": 82.2,
+  "p50_ms": 11.6,
+  "p95_ms": 15.1,
+  "max_ms": 93.4
+ },
+ {
+  "endpoint": "opportunities (144 tenders)",
+  "concurrency": 10,
+  "requests": 200,
+  "errors": 0,
+  "rps": 75.0,
+  "p50_ms": 130.4,
+  "p95_ms": 201.3,
+  "max_ms": 321.5
+ },
+ {
+  "endpoint": "opportunities (144 tenders)",
+  "concurrency": 25,
+  "requests": 200,
+  "errors": 0,
+  "rps": 67.9,
+  "p50_ms": 343.2,
+  "p95_ms": 568.7,
+  "max_ms": 745.1
+ },
+ {
+  "endpoint": "agents timeline",
+  "concurrency": 1,
+  "requests": 200,
+  "errors": 0,
+  "rps": 210.6,
+  "p50_ms": 4.6,
+  "p95_ms": 6.6,
+  "max_ms": 15.8
+ },
+ {
+  "endpoint": "agents timeline",
+  "concurrency": 10,
+  "requests": 200,
+  "errors": 0,
+  "rps": 206.8,
+  "p50_ms": 37.1,
+  "p95_ms": 88.3,
+  "max_ms": 231.8
+ },
+ {
+  "endpoint": "agents timeline",
+  "concurrency": 25,
+  "requests": 200,
+  "errors": 0,
+  "rps": 227.2,
+  "p50_ms": 90.2,
+  "p95_ms": 211.4,
+  "max_ms": 323.7
+ },
+ {
+  "endpoint": "tasks",
+  "concurrency": 1,
+  "requests": 200,
+  "errors": 0,
+  "rps": 114.0,
+  "p50_ms": 8.4,
+  "p95_ms": 12.1,
+  "max_ms": 25.0
+ },
+ {
+  "endpoint": "tasks",
+  "concurrency": 10,
+  "requests": 200,
+  "errors": 0,
+  "rps": 107.6,
+  "p50_ms": 75.9,
+  "p95_ms": 191.1,
+  "max_ms": 382.5
+ },
+ {
+  "endpoint": "tasks",
+  "concurrency": 25,
+  "requests": 200,
+  "errors": 0,
+  "rps": 113.7,
+  "p50_ms": 179.8,
+  "p95_ms": 465.0,
+  "max_ms": 686.3
+ },
+ {
+  "endpoint": "documents",
+  "concurrency": 1,
+  "requests": 200,
+  "errors": 0,
+  "rps": 297.3,
+  "p50_ms": 3.2,
+  "p95_ms": 5.8,
+  "max_ms": 9.8
+ },
+ {
+  "endpoint": "documents",
+  "concurrency": 10,
+  "requests": 200,
+  "errors": 0,
+  "rps": 318.7,
+  "p50_ms": 28.0,
+  "p95_ms": 53.0,
+  "max_ms": 119.2
+ },
+ {
+  "endpoint": "documents",
+  "concurrency": 25,
+  "requests": 200,
+  "errors": 0,
+  "rps": 373.0,
+  "p50_ms": 57.1,
+  "p95_ms": 111.4,
+  "max_ms": 238.7
+ },
+ {
+  "endpoint": "analysis (182 conditions)",
+  "concurrency": 1,
+  "requests": 200,
+  "errors": 0,
+  "rps": 66.3,
+  "p50_ms": 13.7,
+  "p95_ms": 18.9,
+  "max_ms": 175.5
+ },
+ {
+  "endpoint": "analysis (182 conditions)",
+  "concurrency": 10,
+  "requests": 200,
+  "errors": 0,
+  "rps": 59.9,
+  "p50_ms": 152.7,
+  "p95_ms": 297.8,
+  "max_ms": 442.1
+ },
+ {
+  "endpoint": "analysis (182 conditions)",
+  "concurrency": 25,
+  "requests": 200,
+  "errors": 0,
+  "rps": 62.8,
+  "p50_ms": 342.6,
+  "p95_ms": 759.2,
+  "max_ms": 837.7
+ },
+ {
+  "endpoint": "offer draft (200 paragraphs)",
+  "concurrency": 1,
+  "requests": 200,
+  "errors": 0,
+  "rps": 122.7,
+  "p50_ms": 7.6,
+  "p95_ms": 9.6,
+  "max_ms": 100.2
+ },
+ {
+  "endpoint": "offer draft (200 paragraphs)",
+  "concurrency": 10,
+  "requests": 200,
+  "errors": 0,
+  "rps": 76.4,
+  "p50_ms": 77.2,
+  "p95_ms": 285.0,
+  "max_ms": 992.1
+ },
+ {
+  "endpoint": "offer draft (200 paragraphs)",
+  "concurrency": 25,
+  "requests": 200,
+  "errors": 0,
+  "rps": 106.0,
+  "p50_ms": 194.3,
+  "p95_ms": 464.9,
+  "max_ms": 980.7
+ }
+]

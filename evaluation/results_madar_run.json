@@ -1,0 +1,395 @@
+{
+ "booklet": {
+  "pages": 38,
+  "conditions": 182,
+  "knockout_conditions": 25,
+  "mandatory_conditions": 174,
+  "by_kind": {
+   "submission": 66,
+   "policy": 47,
+   "capability": 24,
+   "staff": 13,
+   "other": 9,
+   "certificate": 6,
+   "experience": 4,
+   "registration": 4,
+   "insurance": 3,
+   "tax": 3,
+   "vat": 2,
+   "turnover": 1
+  },
+  "grounding": {
+   "verbatim_on_cited_page": 180,
+   "near_verbatim_on_cited_page": 1,
+   "on_adjacent_page": 1,
+   "not_found": 0,
+   "grounded_rate": 1.0,
+   "exact_page_rate": 0.9945,
+   "not_found_items": []
+  },
+  "pages_without_conditions": [
+   1,
+   2,
+   3,
+   5,
+   35,
+   37,
+   38
+  ],
+  "recall_estimate": {
+   "obligation_sentences": 76,
+   "covered": 48,
+   "uncovered_post_award": 20,
+   "uncovered_bid_stage": 8,
+   "rate": 0.6316,
+   "uncovered_items": [
+    {
+     "page": 10,
+     "overlap": 0.21,
+     "text": "المُقدَّم من أصحاب العطاءات المتقدمة للممارسة بشرط مراعاة المساواة وتكافؤ الفرص بينهم ويتعين أن يكون هذا الطلب واستجابة مقدم",
+     "post_award": false
+    },
+    {
+     "page": 12,
+     "overlap": 0.24,
+     "text": "عطائه أو في إجراء المفاوضات اللاحقة المرتبطة بالعطاء أو الاتفاق و لا تضمن أو تلتزم الهيئة بأي وجه بأن ترسي المشروع لأى",
+     "post_award": false
+    },
+    {
+     "page": 14,
+     "overlap": 0.2,
+     "text": "• تلتزم الشركة بانها قامت باتخاذ كافة الاجراءات التي أتاحت لها الفرصة كاملة للوقوف على طبيعة الاعمال بما ينفي عنها الجهالة",
+     "post_award": false
+    },
+    {
+     "page": 15,
+     "overlap": 0.52,
+     "text": "وإنها ضرورية وذات صله بموضوع الاعمال وخاصة الواردة بالعطاء المقدم منه ولا يجوز التصرف فيها الا بأذن كتابي من الهيئة مع",
+     "post_award": false
+    },
+    {
+     "page": 21,
+     "overlap": 0.19,
+     "text": "• تلتزم الشركة بنظافة المر احيض ومسح السيراميك والأحواض والقواعد الأرضية بالماء والصابون والفنيك ووضع النفتالين داخل",
+     "post_award": false
+    },
+    {
+     "page": 23,
+     "overlap": 0.59,
+     "text": "ونظرا لكون الميناء يعمل بشكل مستمر طوال ايام العام فيجب أن يتم التنسيق بين من ترسو عليه الممارسة وإدارة الميناء للعمل بنظام",
+     "post_award": true
+    },
+    {
+     "page": 24,
+     "overlap": 0.37,
+     "text": "• يلتزم من ترسو عليه الممارسة بإعداد زي موحد لجميع العاملين ( طاقم السيارة – عمال النظافة – عمال الزراعة ( مع تقديم عينة",
+     "post_award": true
+    },
+    {
+     "page": 24,
+     "overlap": 0.29,
+     "text": "• يلتزم من ترسو عليه الممارسة بإجراءات الأمن و تعليمات السلامة بالميناء وتعليمات الدفاع المدني والحماية المدنية والحريق والأمن",
+     "post_award": true
+    },
+    {
+     "page": 24,
+     "overlap": 0.24,
+     "text": "حالة تسببه في وجود أي تلف يلتزم بإعادة الشيء إلى أصله ويحق للهيئة المطالبة بالتعويض عن ذلك",
+     "post_award": false
+    },
+    {
+     "page": 24,
+     "overlap": 0.26,
+     "text": "إلى أصله يتم إصلاحه على حسابه وتحصيله منه وذلك بخلاف المصاريف الإدارية ويجب عليه في جميع الحالات إجراء التنسيق",
+     "post_award": false
+    },
+    {
+     "page": 25,
+     "overlap": 0.32,
+     "text": "• يجب على من ترسو عليه الممارسة القيام بتنفيذ كافة التعليمات والتوجيهات والإرشادات التي تصدرها إدارة الميناء أو جهاز الإشراف",
+     "post_award": true
+    },
+    {
+     "page": 25,
+     "overlap": 0.32,
+     "text": "• يلتزم من ترسو عليه الممارسة بسداد أي تعريفات او مصاريف قد تفرض بقرارات وزارية او بقرارات الهيئة حالا او مستقبلا بشأن ما",
+     "post_award": true
+    },
+    {
+     "page": 25,
+     "overlap": 0.37,
+     "text": "• يجب على مَن ترسو عليه الممارسة مراعاة تطبيق قواعد تشغيل العاملين وعلى الأخص خلال العطلات الرسمية للدولة، وكذا مراعاة",
+     "post_award": true
+    },
+    {
+     "page": 25,
+     "overlap": 0.44,
+     "text": "• يلتزم مَن ترسو عليه الممارسة بوضع العلامات الإرشادية والتحذيرية أثناء العمل بما يحافظ على سلامة العاملين وكافة المتواجدين",
+     "post_award": true
+    },
+    {
+     "page": 25,
+     "overlap": 0.33,
+     "text": "إداراتها ويلتزم من ترسو علية الممارسة بذلك وكافة ما تتخذه اله يئة من إجراءات وقرارات في هذا الشأن وبتيسير أعمال الأشراف",
+     "post_award": true
+    },
+    {
+     "page": 25,
+     "overlap": 0.17,
+     "text": "3- جميع الأثار والعملات والأشياءالأخرى ذات القيمة التي يعثر عليها اثناء العمل يجب الإبلاغ عنها رسميا وتسليمها في الحال",
+     "post_award": true
+    },
+    {
+     "page": 26,
+     "overlap": 0.56,
+     "text": "6- تلتزم الشركة بالعملعلى تركيز اعمال النظافة و جمع المخلفات وكنس الشوارع الرئيسية بالميناء في حالة وجود زيارات أو أعمال",
+     "post_award": false
+    },
+    {
+     "page": 27,
+     "overlap": 0.3,
+     "text": "هذا بخلاف الغرامات والخصومات الأخرى المنصوص عليها في باقي بنود الكراسة ولا يحق للمتعاقد الاعتراض على نسبة الخصم أو الغرامة",
+     "post_award": true
+    },
+    {
+     "page": 36,
+     "overlap": 0.4,
+     "text": "على ان يلتزم الطرف الثاني بأعمال النظافة المتكاملة بميناء غرب بورسعيد وكذلك جميع المناطق والمنشآت التابعة لميناء غرب بورسعيد وتشمل",
+     "post_award": true
+    },
+    {
+     "page": 36,
+     "overlap": 0.29,
+     "text": "بنفس قيمة الغرامة أو الخصم ولا يحق للطرف الثاني الاعتراض على ذلك وليس له الحق في المطالبة بأي تعويض عن ذلك",
+     "post_award": true
+    },
+    {
+     "page": 36,
+     "overlap": 0.23,
+     "text": "وذلك عن طريق جميع إداراتها ويلتزم الطرف الثاني بذلك وبكافة ما يتخذه الطرف الاول من إجراءات وقرارات فى هذا الشأن وتيسير أعمال",
+     "post_award": true
+    },
+    {
+     "page": 36,
+     "overlap": 0.56,
+     "text": "ولا يجوز للطرف الثاني استبدال أي متنازل اليه سبق اعتماده إلا بعد موافقة كتابية من الهيئة",
+     "post_award": true
+    },
+    {
+     "page": 36,
+     "overlap": 0.55,
+     "text": "أو بالنقص في حدود نسبة 15 % (خمسة عشر بالمائة) وبنفس الأسعار المتعاقد عليها مع تسوية السعر الإجمالي تبعاً لذلك ولا يحق للطرف",
+     "post_award": true
+    },
+    {
+     "page": 37,
+     "overlap": 0.22,
+     "text": "يلتزم الطرف الثاني بتنفيذ تعليمات الحماية المدنية والأمن الصناعي بالميناء وتنفيذ أحكام قانون حماية البيئة رقم 4 لسنة1994 وتعديلاته",
+     "post_award": true
+    },
+    {
+     "page": 37,
+     "overlap": 0.21,
+     "text": "كما يلتزم باتخاذ كافة التدابير والاحتياطات التي تكفل منع حدوث أي اصابات أو أضرار للأفراد التابعين له أو لأفراد",
+     "post_award": true
+    },
+    {
+     "page": 37,
+     "overlap": 0.21,
+     "text": "يلتزم الطرف الثاني بتنفيذ كافة القوانين واللوائح والقرارات المنظمة لموضوع هذا العقد والحصول على جميع الموافقات واستخراج كافة التراخيص",
+     "post_award": true
+    },
+    {
+     "page": 37,
+     "overlap": 0.14,
+     "text": "والتصاريح اللازمة لأداء كافة المهام المكلف بها أو للعاملين لديه، كما يلتزم الطرف الثاني بتنفيذ كافة التعليمات الواردة بدليل ا لسلامة والصحة",
+     "post_award": true
+    },
+    {
+     "page": 37,
+     "overlap": 0.43,
+     "text": "التي توجه أو ترسل أو تعلن أو تخطر عليه تكون صحيحة ومنتجة لكافة آثارها القانونية، وفي حالة تغيير أحد الأطراف لعنوانه يتعين عليه",
+     "post_award": true
+    }
+   ]
+  }
+ },
+ "analysis": {
+  "verdicts": {
+   "unproven": 80,
+   "action": 66,
+   "notmet": 24,
+   "met": 11,
+   "partial": 1
+  },
+  "met_with_valid_evidence": 11,
+  "met_without_valid_evidence": [],
+  "every_condition_has_a_verdict": true,
+  "tokens_in": 26200,
+  "tokens_out": 30161,
+  "model_calls": 2
+ },
+ "draft": {
+  "sections": 6,
+  "paragraphs": 200,
+  "written": 75,
+  "placeholders_to_confirm": 125,
+  "written_with_a_citation": 75,
+  "conditions_addressed": 182,
+  "review_issues_by_round": {
+   "1": {
+    "Number not found in the cited documents": 44,
+    "Number differs from documents": 1,
+    "Condition not covered": 7,
+    "Invented experience": 1,
+    "Unsupported claim": 5
+   },
+   "2": {
+    "Contradiction": 1
+   }
+  },
+  "corrections": 1,
+  "status": "blocked",
+  "approved": false,
+  "blocking_knockouts": [
+   "C44",
+   "C45",
+   "C46",
+   "C47",
+   "C48",
+   "C143",
+   "C145",
+   "C181"
+  ],
+  "knockouts_by_verdict": {
+   "action": 17,
+   "unproven": 8
+  },
+  "gate_consistent": true
+ },
+ "tasks": {
+  "action (knock-out)": 1,
+  "confirm": 1,
+  "confirm_reading": 7,
+  "manual": 1,
+  "manual (knock-out)": 6,
+  "missing": 24,
+  "upload": 65,
+  "upload (knock-out)": 2
+ },
+ "agents": [
+  {
+   "agent": "analysis",
+   "purpose": "read_company_document",
+   "model": "gpt-5.5",
+   "calls": 6,
+   "ok": 6,
+   "median_s": 5.2,
+   "max_s": 8.9,
+   "tokens_in": 6863,
+   "tokens_out": 1589
+  },
+  {
+   "agent": "search",
+   "purpose": "read_tender_page",
+   "model": "gpt-5.4-mini",
+   "calls": 3,
+   "ok": 3,
+   "median_s": 9.3,
+   "max_s": 67.6,
+   "tokens_in": 16692,
+   "tokens_out": 13586
+  },
+  {
+   "agent": "search",
+   "purpose": "web_search_tenders",
+   "model": "gpt-5.5",
+   "calls": 1,
+   "ok": 1,
+   "median_s": 71.1,
+   "max_s": 71.1,
+   "tokens_in": 80574,
+   "tokens_out": 3570
+  },
+  {
+   "agent": "search",
+   "purpose": "rank_tenders",
+   "model": "gpt-5.4-mini",
+   "calls": 1,
+   "ok": 1,
+   "median_s": 7.7,
+   "max_s": 7.7,
+   "tokens_in": 1276,
+   "tokens_out": 843
+  },
+  {
+   "agent": "analysis",
+   "purpose": "extract_booklet_conditions",
+   "model": "gpt-5.5",
+   "calls": 2,
+   "ok": 1,
+   "median_s": 302.3,
+   "max_s": 313.0,
+   "tokens_in": 25078,
+   "tokens_out": 26621
+  },
+  {
+   "agent": "analysis",
+   "purpose": "suggest_evidence",
+   "model": "gpt-5.5",
+   "calls": 1,
+   "ok": 1,
+   "median_s": 49.6,
+   "max_s": 49.6,
+   "tokens_in": 1122,
+   "tokens_out": 3540
+  },
+  {
+   "agent": "writer",
+   "purpose": "write_draft",
+   "model": "gpt-5.5",
+   "calls": 1,
+   "ok": 1,
+   "median_s": 192.1,
+   "max_s": 192.1,
+   "tokens_in": 11288,
+   "tokens_out": 12302
+  },
+  {
+   "agent": "review",
+   "purpose": "review_draft",
+   "model": "gpt-5.5",
+   "calls": 2,
+   "ok": 2,
+   "median_s": 55.7,
+   "max_s": 84.3,
+   "tokens_in": 34384,
+   "tokens_out": 11197
+  },
+  {
+   "agent": "writer",
+   "purpose": "correct_draft",
+   "model": "gpt-5.5",
+   "calls": 1,
+   "ok": 1,
+   "median_s": 212.3,
+   "max_s": 212.3,
+   "tokens_in": 19968,
+   "tokens_out": 14474
+  }
+ ],
+ "failures": {
+  "total": 1,
+  "recovered_later": 1
+ },
+ "tenders": {
+  "total": 144,
+  "by_source": {
+   "page:ncedc.gov.eg": 86,
+   "sczone": 39,
+   "page:www.monofeya.gov.eg": 11,
+   "page:moee.gov.eg": 6,
+   "worldbank": 2
+  }
+ }
+}
