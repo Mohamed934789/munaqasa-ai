@@ -1,0 +1,9 @@
+{
+  "buildCommand": "",
+  "outputDirectory": "frontend",
+  "rewrites": [
+    { "source": "/api/status", "destination": "/status.json" },
+    { "source": "/static/:path*", "destination": "/:path*" },
+    { "source": "/((?!status\\.json|app\\.css|app\\.js|index\\.html).*)", "destination": "/index.html" }
+  ]
+}

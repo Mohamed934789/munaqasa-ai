@@ -1,0 +1,220 @@
+{
+  "ai_enabled": false,
+  "model": "gpt-5.5",
+  "web_search": true,
+  "web_domains": [
+    "gov.eg",
+    "sczone.eg",
+    "etenders.gov.eg"
+  ],
+  "refresh_hours": 6.0,
+  "sources": [
+    {
+      "key": "sczone",
+      "name": "المنطقة الاقتصادية لقناة السويس␞Suez Canal Economic Zone",
+      "url": "https://sczone.eg",
+      "kind": "page",
+      "last_ok": null,
+      "last_count": null,
+      "error": false
+    },
+    {
+      "key": "worldbank",
+      "name": "البنك الدولي — مشروعات في مصر␞World Bank — projects in Egypt",
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement",
+      "kind": "api",
+      "last_ok": null,
+      "last_count": null,
+      "error": false
+    }
+  ],
+  "tenders": 0,
+  "open_tenders": 0,
+  "companies": 0,
+  "sectors": {
+    "construction": "مقاولات وأعمال مدنية␞Construction & civil works",
+    "electrical": "أعمال كهربائية وطاقة␞Electrical & power",
+    "solar": "طاقة شمسية وإنارة␞Solar & lighting",
+    "it": "تقنية المعلومات والاتصالات␞IT & telecom",
+    "cleaning": "نظافة وخدمات مرافق␞Cleaning & facility services",
+    "maintenance": "صيانة وتشغيل␞Maintenance & operation",
+    "supplies": "توريدات عامة␞General supplies",
+    "office": "أدوات مكتبية وأثاث␞Office supplies & furniture",
+    "vehicles": "سيارات وإطارات وقطع غيار␞Vehicles, tyres & spare parts",
+    "safety": "سلامة وصحة مهنية وإطفاء␞Safety & fire protection",
+    "security": "أمن وحراسة␞Security & guarding",
+    "pest": "مكافحة آفات␞Pest control",
+    "consulting": "استشارات ودراسات␞Consulting & studies",
+    "marine": "أعمال بحرية وموانئ␞Marine & ports",
+    "medical": "مستلزمات طبية␞Medical supplies",
+    "food": "أغذية وإعاشة␞Food & catering",
+    "other": "أخرى␞Other"
+  },
+  "regions": {
+    "cairo": "القاهرة الكبرى␞Greater Cairo",
+    "alex": "الإسكندرية␞Alexandria",
+    "delta": "الدلتا␞Delta",
+    "canal": "القناة وسيناء␞Canal & Sinai",
+    "upper": "الصعيد␞Upper Egypt",
+    "red_sea": "البحر الأحمر␞Red Sea",
+    "all": "كل المحافظات␞All governorates"
+  },
+  "doc_types": {
+    "registration": "سجل تجاري␞Commercial register",
+    "tax": "بطاقة ضريبية␞Tax card",
+    "vat": "شهادة ضريبة القيمة المضافة␞VAT certificate",
+    "certificate": "شهادة / ترخيص / تصنيف␞Certificate / licence / classification",
+    "contract": "عقد أو شهادة إنجاز (سابقة أعمال)␞Contract or completion certificate",
+    "financials": "قوائم مالية سنوية␞Annual financial statements",
+    "cv": "سيرة ذاتية / مؤهلات فريق␞CV / staff qualifications",
+    "equipment": "إثبات ملكية أو استئجار معدة␞Equipment ownership or lease",
+    "policy": "سياسة تجارية (ضمان، تسليم)␞Commercial policy (warranty, delivery)",
+    "profile": "ملف تعريفي للشركة␞Company profile",
+    "group_report": "تقرير سنوي لمجموعة␞Group annual report",
+    "insurance": "شهادة تأمينات اجتماعية␞Social insurance certificate",
+    "other": "مستند آخر␞Other document"
+  },
+  "required_docs": [
+    [
+      "registration",
+      "السجل التجاري (مستخرج حديث)␞Commercial register (recent extract)"
+    ],
+    [
+      "tax",
+      "البطاقة الضريبية␞Tax card"
+    ]
+  ],
+  "recommended_docs": [
+    [
+      "profile",
+      "الملف التعريفي للشركة (يحدد نشاطكم للبحث)␞Company profile (tells search what you do)"
+    ],
+    [
+      "contract",
+      "سابقة أعمال: عقد أو شهادة إنجاز␞Track record: contract or completion certificate"
+    ],
+    [
+      "certificate",
+      "شهادة أو تصنيف أو ترخيص␞Certificate, classification or licence"
+    ],
+    [
+      "financials",
+      "آخر قوائم مالية␞Latest financial statements"
+    ]
+  ],
+  "roles": {
+    "admin": "مدير الحساب␞Account admin",
+    "officer": "موظف عطاءات␞Bid officer",
+    "approver": "معتمد␞Approver",
+    "viewer": "مشاهد␞Viewer"
+  },
+  "agents": {
+    "search": {
+      "name": "وكيل البحث والترشيح␞Search & shortlisting agent",
+      "icon": "search",
+      "role": "يراقب صفحات المناقصات الرسمية ويقرأ الجديد فيها، ويبحث في الويب الحكومي، ويرتب الفرص لكل شركة مع أسباب.␞Watches official tender pages and reads what is new, searches government websites, and ranks opportunities for each company with reasons.",
+      "limits": "مصادر رسمية فقط، وأي مناقصة لا يوجد نصها في الصفحة تُحذف. لا يحكم على الأهلية قبل الكراسة.␞Official sources only; a tender whose text is not on the page is dropped. No eligibility claim before the booklet."
+    },
+    "analysis": {
+      "name": "وكيل التحليل والمطابقة␞Analysis & matching agent",
+      "icon": "layers",
+      "role": "يقرأ مستندات الشركة والكراسات (حتى الممسوحة)، يستخرج كل شرط بنصه وصفحته، ويقترح الدليل لكل شرط.␞Reads company documents and booklets (even scanned), extracts every condition with its text and page, and suggests evidence.",
+      "limits": "لا يقرر الحالة: الكود يحسمها من المستندات المؤكدة. «غير مثبت» لا يصير «محققًا» دون دليل.␞Never decides a status: code does, from confirmed documents. “Not proven” never becomes “met” without evidence."
+    },
+    "writer": {
+      "name": "وكيل كتابة العرض␞Proposal writing agent",
+      "icon": "pen",
+      "role": "يكتب مسودة العرض الفني من المعلومات المؤكدة فقط، ويربط كل جملة بمستند وشرط.␞Writes the technical offer from confirmed facts only, linking every sentence to a document and a condition.",
+      "limits": "لا يخترع خبرة أو رقمًا أو سعرًا؛ الناقص يصبح خانة «للتأكيد».␞Never invents experience, numbers or prices; gaps become “to confirm” placeholders."
+    },
+    "review": {
+      "name": "وكيل المراجعة␞Review agent",
+      "icon": "shield",
+      "role": "يراجع الأرقام والمراجع والتغطية والتناقضات، ويعيد الأخطاء لمحاولة تصحيح واحدة.␞Checks numbers, references, coverage and contradictions, and sends errors back for one correction.",
+      "limits": "ما يبقى بعد التصحيح يُحال للمستخدم. فشل شرط استبعادي يمنع وصف الحزمة بالجاهزة.␞What remains goes to a person. A failed knock-out condition blocks “ready”."
+    }
+  },
+  "statuses": {
+    "met": "محقق بدليل␞Met, with evidence",
+    "partial": "جزئي␞Partial",
+    "notmet": "غير محقق␞Not met",
+    "unproven": "غير مثبت␞Not proven",
+    "action": "إجراء تقديم␞Submission step"
+  },
+  "weights": {
+    "fit": 0.35,
+    "compliance": 0.3,
+    "time": 0.15,
+    "effort": 0.1,
+    "risk": 0.1
+  },
+  "plans": {
+    "trial": {
+      "name": "تجربة مجانية␞Free trial",
+      "price_egp": 0,
+      "period": "14 يومًا␞14 days",
+      "analyses": 3,
+      "drafts": 1,
+      "users": 2,
+      "for": "أي شركة تريد أن تجرّب␞Any company that wants to try",
+      "features": [
+        "بحث وتنبيهات بلا حد␞Unlimited search and alerts",
+        "3 تحليلات كراسات␞3 booklet analyses",
+        "مسودة عرض واحدة␞1 offer draft",
+        "مستخدمان (مُعِد ومعتمد)␞2 users (preparer + approver)"
+      ]
+    },
+    "basic": {
+      "name": "أساسي␞Basic",
+      "price_egp": 2500,
+      "period": "شهريًا␞per month",
+      "analyses": 10,
+      "drafts": 5,
+      "users": 2,
+      "for": "شركة صغيرة تقدّم أحيانًا␞A small company that bids sometimes",
+      "features": [
+        "بحث وتنبيهات بلا حد␞Unlimited search and alerts",
+        "10 تحليلات شهريًا␞10 analyses a month",
+        "5 مسودات عروض␞5 offer drafts",
+        "مستخدمان␞2 users"
+      ]
+    },
+    "pro": {
+      "name": "احترافي␞Pro",
+      "price_egp": 6000,
+      "period": "شهريًا␞per month",
+      "popular": true,
+      "analyses": 30,
+      "drafts": 12,
+      "users": 5,
+      "for": "شركة تقدّم على مناقصات كثيرة␞A company that bids often",
+      "features": [
+        "كل مزايا الأساسي␞Everything in Basic",
+        "30 تحليلًا شهريًا␞30 analyses a month",
+        "12 مسودة عرض شهريًا + تصدير Word␞12 offer drafts a month + Word export",
+        "5 مستخدمين وأدوار اعتماد␞5 users with approval roles"
+      ]
+    },
+    "enterprise": {
+      "name": "مؤسسات␞Enterprise",
+      "price_egp": null,
+      "price_from_egp": 15000,
+      "period": "شهريًا␞per month",
+      "analyses": null,
+      "drafts": null,
+      "users": null,
+      "for": "مجموعات وشركات قابضة␞Groups and holdings",
+      "features": [
+        "عدة شركات تابعة␞Several subsidiaries",
+        "مستخدمون بلا حد␞Unlimited users",
+        "مصادر مناقصات خاصة␞Private tender sources",
+        "دعم مخصص␞Dedicated support"
+      ]
+    }
+  },
+  "extra_pack": {
+    "analyses": 10,
+    "price_egp": 800
+  },
+  "annual": "الاشتراك السنوي: شهران مجانًا␞Annual plan: two months free"
+}
